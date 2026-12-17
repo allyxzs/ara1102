@@ -1,0 +1,132 @@
+{
+  "goal_hours": 8.0,
+  "entries": [
+    {
+      "date": "2026-12-03",
+      "bedtime": "00:40",
+      "wake": "06:20",
+      "quality": 2,
+      "symptoms": [
+        "woke at night",
+        "morning headache"
+      ],
+      "notes": "Late screen time."
+    },
+    {
+      "date": "2026-12-04",
+      "bedtime": "00:25",
+      "wake": "06:30",
+      "quality": 2,
+      "symptoms": [
+        "woke at night"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-05",
+      "bedtime": "00:10",
+      "wake": "06:35",
+      "quality": 3,
+      "symptoms": [
+        "dry mouth"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-06",
+      "bedtime": "23:55",
+      "wake": "06:40",
+      "quality": 3,
+      "symptoms": [],
+      "notes": "Read before bed."
+    },
+    {
+      "date": "2026-12-07",
+      "bedtime": "23:50",
+      "wake": "06:45",
+      "quality": 3,
+      "symptoms": [
+        "snoring"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-08",
+      "bedtime": "23:40",
+      "wake": "06:50",
+      "quality": 4,
+      "symptoms": [],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-09",
+      "bedtime": "23:35",
+      "wake": "06:55",
+      "quality": 4,
+      "symptoms": [
+        "woke at night"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-10",
+      "bedtime": "23:30",
+      "wake": "07:00",
+      "quality": 4,
+      "symptoms": [],
+      "notes": "No coffee after 16:00."
+    },
+    {
+      "date": "2026-12-11",
+      "bedtime": "23:25",
+      "wake": "07:00",
+      "quality": 4,
+      "symptoms": [
+        "dry mouth"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-12",
+      "bedtime": "23:20",
+      "wake": "07:05",
+      "quality": 5,
+      "symptoms": [],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-13",
+      "bedtime": "23:15",
+      "wake": "07:10",
+      "quality": 5,
+      "symptoms": [],
+      "notes": "Woke up before the alarm."
+    },
+    {
+      "date": "2026-12-14",
+      "bedtime": "23:10",
+      "wake": "07:10",
+      "quality": 5,
+      "symptoms": [
+        "snoring"
+      ],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-15",
+      "bedtime": "23:05",
+      "wake": "07:15",
+      "quality": 5,
+      "symptoms": [],
+      "notes": ""
+    },
+    {
+      "date": "2026-12-16",
+      "bedtime": "23:00",
+      "wake": "07:20",
+      "quality": 5,
+      "symptoms": [],
+      "notes": "Best morning in weeks."
+    }
+  ]
+}
